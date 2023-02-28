@@ -1,6 +1,6 @@
 Dakle, evo uputstava kojih ćete se pridržavati kada radite na dokumentaciji kursa.
 
-**Važno upozorenje!!! dogovorili smo da istovremeno ne radimo na istim fajlovima, da ne bi došlo do konflikata prilikom pripajanja `main` grani. Ovo je neopnodno zbog prirode jupyter svezaka i nedostatka dobrih alata za rešavanje konflikata koji nastaju prilikom promena u njima.**
+**Važno upozorenje!!! Dogovorili smo da istovremeno ne radimo na istim fajlovima, da ne bi došlo do konflikata prilikom pripajanja `main` grani. Ovo je neopnodno zbog prirode jupyter svezaka i nedostatka dobrih alata za rešavanje konflikata koji nastaju prilikom promena u njima.**
 
 Usvojena strategija je tzv. **GitHub flow**, koji vizuelno predstavljen izgleda na sledeći način:
 
