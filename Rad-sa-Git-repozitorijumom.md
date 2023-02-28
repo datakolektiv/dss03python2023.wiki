@@ -8,7 +8,7 @@ Više o drugim strategijama [ovde](https://www.flagship.io/git-branching-strateg
 
 Više o usvojenom načinu rada:
 - Grane se kreiraju za rad na dokumentaciji sesija ili listama zadatakka. Kreirate ih na github UI. Ovo je bolje, jer kasnije prilikom povlačenja grane u lokal, git zna koja je odgovarajuća grana na `origin`.
-- Cela procedura rada se može opisati sledećim nizom komandi:
+- Cela procedura rada u lokalu se može opisati sledećim nizom koraka:
 ```
 # create a feature branch that is based off main
 git checkout <<branch_name>>
