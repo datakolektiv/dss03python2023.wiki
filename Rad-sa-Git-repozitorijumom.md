@@ -36,3 +36,5 @@ git rebase origin/main
 git push --force-with-lease
 ```
 - PR (pull request) kreirate na github UI. Kada bar jedan od dvojice drugih kolega kaže da je sve u redu, može se izvršiti pripajanje `main` grani, i tu se rad na vašoj grani završava.
+
+Više o prethodno navedenim koracima [ovde](https://gist.github.com/markreid/12e7c2203916b93d23c27a263f6091a0).
